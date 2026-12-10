@@ -861,7 +861,45 @@ const detailsDatabase = {
             { label: "Material", value: "Lightweight plastic with premium glitter finish" },
             { label: "Shape", value: "Heart" },
             { label: "Hanging Type", value: "Included ribbon loop for easy attachment" },
-            { label: "Occasion", value: "Christmas tree, wedding decor, party favors" }]
+            { label: "Occasion", value: "Christmas tree, wedding decor, party favors" }],
+        faq: [
+            {
+                q: "Do the glitter and beaded finishes on this heart ornament shed heavily during shipping or store handling?",
+                a: "No, this beaded and glitter heart hanging ornament uses high-adhesion bonding to keep the decorative beads and sparkle coating firmly attached to the lightweight foam core. Minimal loose shimmer may occur upon initial unboxing, making it clean and practical for retail shelving, gift displays, and repeated seasonal use."},
+            {
+                q: "Where can this heart-shaped hanging decor be used, and how is it suspended?",
+                a: "Each heart ornament comes with an attached sheer ribbon hanging loop at the top for effortless display on doors, walls, window hooks, Valentine's Day trees, and wedding or party backdrops. Because of its lightweight construction, it hangs securely on standard adhesive hooks or light branches without sagging."},
+            {
+                q: "How are these glitter heart ornaments packed for wholesale shipping to prevent surface rubbing or crushing?",
+                a: "Each heart ornament is packed directly into protective export cartons with inner polybags or dividers to prevent surface friction and protect the beaded texture during transit. For bulk and private-label orders, we support custom color matching, barcode stickers, brand hangtags, and carton shipping marks upon request."},
+            {
+                q: "What color options are available in this beaded heart collection, and can wholesale buyers mix colors?",
+                a: "This collection features classic Valentine's Day and romantic tones—including rich crimson red, soft blush pink, and rose pink—with additional colorways added periodically. Wholesale buyers can mix multiple colors within a single order to build coordinated retail assortments for Valentine's Day, Mother's Day, and wedding events."}]
+    },
+    "heart tulip wreath with satin bow wholesale valentines spring decor": {
+        category: "holiday",
+        subcategory: "valentines-day", 
+        code: "Item Code: vd20261210",
+        description: "This heart-shaped artificial tulip wreath features lifelike silk tulip blooms, green foliage, and a double-layered satin ribbon bow, available in multiple color options for Valentine's Day, Spring, and Mother's Day displays. Built with an integrated hanging loop at the top, each wreath arrives ready for retail shelving, front door merchandising, or event decor with zero assembly required.",
+        images: [
+            "/aileen-home-studio/images/products/holiday-decor/valentines-day/vd20261210/heart-tulip-wreath-rose-red-gold-bow-front-door.jpg",
+            "/aileen-home-studio/images/products/holiday-decor/valentines-day/vd20261210/heart-tulip-wreath-pastel-pink-gold-bow-mothers-day.jpg",
+            "/aileen-home-studio/images/products/holiday-decor/valentines-day/vd20261210/heart-tulip-wreath-pink-silver-bow-spring-decor.jpg",
+            "/aileen-home-studio/images/products/holiday-decor/valentines-day/vd20261210/heart-tulip-wreath-red-gold-bow-valentines-decor.jpg"], 
+        specs: [
+            { label: "Product Name", value: "Heart-Shaped Artificial Tulip Wreath with Satin Bow" },
+            { label: "Recommended Seasons", value: "Valentine's Day, Spring, Easter, Mother's Day, Weddings" },
+            { label: "Application", value: "Front doors, indoor walls, retail window displays, hospitality & event arches" }],
+        faq: [
+            {
+                q: "Can this heart tulip wreath be sold after Valentine's Day without becoming dead stock?",
+                a: "Yes, this heart-shaped artificial tulip wreath is designed as a multi-season SKU that transitions smoothly from Valentine's Day into Spring, Easter, and Mother's Day. While the red tulip styles target February holiday shoppers, the softer pink and pastel variations function as evergreen spring front-door decor through May."},
+            {
+                q: "Does the wreath come with a hanging loop, and is it suitable for outdoor front doors?",
+                a: "Every heart tulip wreath includes a pre-attached hanging loop concealed behind the top ribbon bow for immediate wall or door display. It is suitable for indoor spaces and covered front porches; to preserve the satin ribbon and silk tulip colors, avoid prolonged exposure to direct rain or harsh sunlight."},
+            {
+                q: "How are these artificial tulip wreaths packed for wholesale shipping, and can we customize colors or packaging?",
+                a: "Each heart tulip wreath is packed directly into sturdy export cartons designed to minimize petal and ribbon crushing during transit. For wholesale and private-label orders, we support custom flower/ribbon color matching, barcode stickers, brand hangtags, and carton shipping marks upon request."}]
     },
     // ==========================================
     // 💡 大类 1：Holiday Decor (cat: "easter")
