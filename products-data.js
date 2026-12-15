@@ -225,7 +225,20 @@ const detailsDatabase = {
             { label: "Available Styles", value: "Full circular frosted pine wreath asymmetrical half-decorated grapevine rattan wreath" },
             { label: "Design Style", value: "Snowy frosted classic christmas style" },
             { label: "Features", value: "Hand assembled lightweight easy to hang reusable multiple decorative style choices" },
-            { label: "Application", value: "Front door entryway mantel wall window indoor holiday decoration" }]
+            { label: "Application", value: "Front door entryway mantel wall window indoor holiday decoration" }],
+        faq: [
+            {
+                q: "What styles and frame options are available for this Frosted Snowy Christmas Wreath?",
+                a: "This collection offers multiple frosted winter wreath variations, including full circular snowy pine frames and asymmetrical natural grapevine rattan base wreaths. Depending on the style, each wreath is accented with red-and-white striped bows, peppermint candy ornaments, mini gift boxes, pinecones, red berries, glossy baubles, or golden candle holders."},
+            {
+                q: "Where can I hang or display these winter Christmas wreaths?",
+                a: "Each wreath comes ready to hang and works beautifully on front doors, entryways, living room walls, windows, and above fireplace mantels. They bring a festive snowy holiday look to both home interiors and covered porch or boutique storefront displays."},
+            {
+                q: "Are the frosted pine branches and decorative ornaments durable for seasonal reuse?",
+                a: "Yes—crafted with sturdy pine foliage, natural grapevine rattan bases, and securely attached festive accents, these wreaths are designed to hold their shape and winter-frosted look across multiple holiday seasons when stored in a cool, dry place."},
+            {
+                q: "Can I mix different wreath styles in one order or inquire about wholesale pricing?",
+                a: "Certainly. Whether you want to select specific designs for retail display, event styling, or seasonal resale, please reach out via Email Inquiry or WhatsApp to request style details, MOQ, and pricing."}]      
     },
     "autumn golden christmas wreath grapevine rattan base orange gold for front door fall seasonal wall decor": {
         category: "holiday", 
