@@ -21,7 +21,20 @@ const detailsDatabase = {
             { label: "Product Type", value: "Designer Art Toy / Collectible Figure / Desktop Statue" },
             { label: "Material", value: "High-Quality Resin / PVC (Hand-painted)" },
             { label: "Base Type", value: "Circular Display Base with Nameplate" },
-            { label: "Suitable Scenes", value: "Office Desk, Entrance Shelf, Bookshelf, Living Room, Display Cabinet" }]
+            { label: "Suitable Scenes", value: "Office Desk, Entrance Shelf, Bookshelf, Living Room, Display Cabinet" }],
+        faq: [
+            {
+                q: "What makes the Mei Mei Mushroom Zombie figure a unique collectible art toy?",
+                a: "Mei Mei blends quirky zombie charm with a playful pastel pink mushroom cap dotted in white, a blue character body, a MEI MEI display base, and twin pink-and-gold dumbbell accessories. It stands out for collectors looking for fun designer vinyl/art toys beyond standard figures."},
+            {
+                q: "Where does the Mei Mei figure look best as desktop or shelf decor?",
+                a: "Designed as a compact desktop decor piece, Mei Mei works great on computer desks, bookshelves, studio tables, gaming setups, and display cabinets. The bright pink cap and expressive eyes add an instant pop of personality to minimalist or creative workspaces."},
+            {
+                q: "Who is this mushroom zombie collectible figure a good gift for?",
+                a: "It makes a memorable gift for art toy collectors, pop-culture fans, gamer friends, illustrators, and anyone who loves quirky mushroom or cute-weird aesthetic decor. Because it comes with a dedicated display base, it is ready to show off right out of the box."},
+            {
+                q: "Can I order Mei Mei figures in bulk or request custom details for my shop or project?",
+                a: "Yes—whether you are sourcing small batches for a boutique, gift shop, or studio display, or inquiring about order quantities and customization options, you can reach out directly via Email Inquiry or WhatsApp with Item Code T20260929 for fast assistance."}]
     },
     "christmas plush mouse shelf sitter doll for holiday mantel decor": {
         category: "home", 
@@ -41,7 +54,20 @@ const detailsDatabase = {
             { label: "Style / Theme", value: "Nordic, Farmhouse, Vintage Christmas, Cozy Festive" },
             { label: "Color Palette", value: "Crimson Red, Cream White, Warm Grey, Rustic Brown" },
             { label: "Features", value: "Sitting posture with dangling legs, weighted base" },
-            { label: "Suitable Scenes", value: "Fireplace Mantel, Bookshelf, Sofa, Tiered Tray, Window Sill" }]
+            { label: "Suitable Scenes", value: "Fireplace Mantel, Bookshelf, Sofa, Tiered Tray, Window Sill" }],
+        faq: [
+            {
+                q: "What makes this Christmas Plush Mouse Shelf Sitter Doll special for holiday decor?",
+                a: "Crafted with a cozy Scandinavian-style aesthetic, this handcrafted Christmas mouse doll features a classic red reindeer knit sweater, a soft white plush scarf, and red felt boots with white laces. Its dangling long-legged design adds warmth and traditional festive charm to any holiday setup."},
+            {
+                q: "Where can I display this Christmas mouse shelf sitter doll?",
+                a: "Thanks to its weighted sitting body and flexible dangling legs, it perches effortlessly on fireplace mantels, bookshelves, window sills, entryway tables, or beneath the Christmas tree. It blends seamlessly into rustic, Nordic, and classic farmhouse holiday themes."},
+            {
+                q: "Is this plush mouse figurine a good Christmas gift or stocking stuffer?",
+                a: "Yes—its timeless knitwear details and charming handmade look make it a thoughtful holiday gift for families, hostesses, festive decor lovers, and collectors of seasonal plush figurines."},
+            {
+                q: "Can I place a bulk order or inquire about customization for my boutique or holiday project?",
+                a: "Absolutely. Whether you are sourcing seasonal decor for a gift shop, retail store, or commercial holiday display, feel free to contact us via Email Inquiry or WhatsApp for order quantities, pricing, and customization details."}]
     },
     // ==========================================
     // 🎄 大类 1：Holiday Decor (cat: "holiday")
