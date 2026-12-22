@@ -257,7 +257,20 @@ const detailsDatabase = {
             { label: "Available Styles", value: "Full circular pine wreath asymmetrical half-decorated grapevine rattan wreath" },
             { label: "Design Style", value: "Luxury warm gold orange christmas style" },
             { label: "Features", value: "Hand assembled lightweight easy to hang reusable multiple decorative style choices" },
-            { label: "Application", value: "Front door entryway mantel wall window indoor christmas decoration" }]
+            { label: "Application", value: "Front door entryway mantel wall window indoor christmas decoration" }],
+        faq: [
+            {
+                q: "Are these orange and gold wreaths suitable for both fall and Christmas decorating?",
+                a: "Yes. The warm orange poinsettias, eucalyptus leaves, pinecones, and metallic gold accents bridge autumn and winter palettes naturally, so you can style them from Thanksgiving through Christmas without switching decor."},
+            {
+                q: "Where can these orange and gold wreaths be hung for indoor and seasonal displays?",
+                a: "They are designed as ready-to-hang decor for front doors, entryways, mantels, interior walls, and windows. The autumn-meets-holiday palette transitions smoothly from fall seasonal displays into Christmas and winter styling for homes, studios, and boutique storefronts."},
+            {
+                q: "Can independent shops and B2B buyers request custom combinations or mixed-style orders?",
+                a: "Yes. We support flexible inquiry options for small overseas importers, retail shops, and studios—including mixed-style assortments, bow or accent adjustments, and custom packaging details based on the selected style. Share your target quantity and preferred designs via Email or WhatsApp for a tailored quote."},
+            {
+                q: "How should I store and fluff artificial pine and grapevine wreaths after the holidays?",
+                a: "Gently reshape the pine tips, eucalyptus stems, and bows before hanging so the silhouette looks full. After the season, dust lightly with a dry cloth or low-airflow duster and store flat or upright in a dry, breathable bag or box away from direct heat to protect the metallic finish and rattan base."}]      
     },
     "luxury golden christmas wreath grapevine rattan frame full gold for front door elegant holiday wall decor": {
         category: "holiday", 
@@ -277,7 +290,20 @@ const detailsDatabase = {
             { label: "Available Styles", value: "Full circular pine wreath asymmetrical half-decorated grapevine rattan wreath" },
             { label: "Design Style", value: "Elegant luxury golden tone christmas style" },
             { label: "Features", value: "Hand assembled lightweight easy to hang reusable multiple decorative style choices" },
-            { label: "Application", value: "Front door entryway mantel wall window indoor christmas decoration" }]
+            { label: "Application", value: "Front door entryway mantel wall window indoor christmas decoration" }],
+        faq: [
+            {
+                q: "Do these full gold Christmas wreaths match warm LED lights or modern neutral interiors?",
+                a: "Yes. The layered mix of glossy golden baubles, metallic star ornaments, and champagne-toned poinsettias reflects warm fairy lights softly without looking harsh, blending naturally with minimalist, classic, or modern neutral holiday decor."},
+            {
+                q: "Can I order these wreaths as a ready-to-hang gift or commercial display centerpiece?",
+                a: "Definitely. Each wreath arrives pre-assembled on either a full circular artificial pine frame or an asymmetrical natural grapevine rattan frame, making it effortless to unpack and hang right away for holiday gifting, office lobbies, cafes, or boutique window displays."},
+            {
+                q: "Are the golden candle holder and star ornament accents delicate to handle during setup?",
+                a: "The ornaments are secured firmly to wired stems and built to handle normal seasonal decorating. Simply hold the wreath by the inner pine or grapevine frame when hanging or adjusting, and the decorative accents will stay well balanced and intact."},
+            {
+                q: "What details should I include when requesting wholesale pricing or custom packaging options?",
+                a: "Just let us know your preferred wreath style, estimated order quantity, destination country, and whether you need custom box branding or mixed-style cartons. Reach out directly via Email Inquiry or WhatsApp for a tailored quote and lead time."}]      
     },
     "christmas wreath metallic pine material 60cm silver poinsettia design for front door wall hanging decor": {
         category: "holiday", 
@@ -294,7 +320,20 @@ const detailsDatabase = {
             { label: "Available Styles", value: "Less floral layout / multi poinsettia full layout" },
             { label: "Design Style", value: "Modern silver metallic winter christmas style" },
             { label: "Features", value: "Hand assembled lightweight easy to hang reusable winter festive decor" },
-            { label: "Application", value: "Front door entryway mantel wall window indoor holiday decoration" }]
+            { label: "Application", value: "Front door entryway mantel wall window indoor holiday decoration" }],
+        faq: [
+            {
+                q: "How big is a 60cm silver Christmas wreath, and does it fit standard front doors and walls?",
+                a: "A 60cm (approx. 24-inch) full circular pine wreath is the ideal statement size for standard residential front doors, entryway walls, fireplace mantels, and large indoor windows. Its dense artificial pine base gives a balanced, eye-catching silhouette without overpowering your doorway or seasonal wall hanging decor."},
+            {
+                q: "What makes the silver poinsettia, eucalyptus sprigs, and metallic pine design look full and elegant?",
+                a: "Each silver tone holiday wreath layers metallic silver poinsettia flowers, glossy silver baubles, textured fabric bows, and realistic eucalyptus sprigs over a lush, deep-green circular artificial pine frame. This mix of matte greenery and reflective silver accents creates a crisp winter wonderland look suitable for modern, classic, or minimalist Christmas decorating."},
+            {
+                q: "Can this silver artificial pine wreath be used for both winter holiday decor and covered outdoor entryways?",
+                a: "Yes. It comes ready to hang for indoor Christmas seasonal decoration—such as living room walls, staircases, dining rooms, and mantels—and can also be displayed on sheltered front doors or covered porches. Keeping it protected from direct rain, snow, and harsh sunlight helps preserve the glossy baubles, fabric bows, and metallic poinsettia finish season after season."},
+            {
+                q: "Is wholesale pricing, sample inquiry, or custom packaging available for this 60cm silver wreath?",
+                a: "Yes. We welcome inquiries from boutique retail shops, small overseas importers, interior stylists, and commercial buyers looking for bulk holiday wreaths, mixed seasonal assortments, or custom packaging solutions. Simply send your estimated quantity, preferred decorative layout, and destination country via Email Inquiry or WhatsApp to receive pricing and lead times."}]      
     },
     "green artificial christmas wreath pine cypress eucalyptus red berry pinecone front door winter rustic decor": {
         category: "holiday", 
@@ -315,9 +354,22 @@ const detailsDatabase = {
             { label: "Available Styles", value: "Plain greenery with pinecone / blue berry foliage wreath / red berry wreath with red bow / pre-lit cypress wreath / simple pinecone cypress wreath" },
             { label: "Design Style", value: "Rustic natural farmhouse winter christmas style" },
             { label: "Features", value: "Hand assembled/lightweight easy hanging/reusable seasonal wreath/optional lighting design" },
-            { label: "Application", value: "Front door entryway mantel wall window indoor seasonal decoration" }]
+            { label: "Application", value: "Front door entryway mantel wall window indoor seasonal decoration" }],
+        faq: [
+            {
+                q: "Does this green artificial Christmas wreath come with pre-installed LED lights?",
+                a: "Yes, one variation in this green foliage wreath range supports pre-installed LED lights for a warm evening glow. Other options focus on unlit, natural-style greenery—combining cypress, pine, and eucalyptus sprigs with pinecones, red berries, blue berries, or fabric ribbon—so you can choose the exact rustic winter look you prefer."},
+            {
+                q: "Which natural greenery and accents give these rustic winter wreaths a realistic look?",
+                a: "Built on a circular 60cm (approx. 24-inch) frame, the wreaths blend layered artificial cypress, pine needles, and eucalyptus sprigs for a lush, textured base. Depending on the design, they are accented with natural-looking pinecones, bright red berries, frosted blue berries, or classic fabric ribbon—bringing an effortless woodland and farmhouse vibe to seasonal decorating."},
+            {
+                q: "Where can a 60cm (24-inch) cypress and pinecone wreath be styled throughout the winter?",
+                a: "The versatile 60cm size fits front doors, fireplace mantels, windows, and interior walls cleanly. Because the natural green foliage transitions easily from early winter to Christmas and New Year, it works well as year-round or multi-season rustic door decor for homes, cozy cafes, studios, and boutique storefronts."},
+            {
+                q: "How can overseas retailers and small importers inquire about bulk orders or mixed berry-and-pinecone styles?",
+                a: "Simply reach out via Email Inquiry or WhatsApp with your preferred variations (lit or unlit), estimated order quantity, and destination country. We support flexible B2B inquiries for retail shops, independent studios, and small importers, including mixed-style assortments and custom packaging options based on your order plan."}]      
     },
-    "white flocked christmas wreath red decor poinsettia bauble bow front door seasonal customizable size color": {
+    "white pvc christmas wreath red decor poinsettia bauble bow front door seasonal customizable size color": {
         category: "holiday", 
         subcategory: "christmas", 
         code: "Item Code: w20260714",
@@ -333,7 +385,20 @@ const detailsDatabase = {
             { label: "Available Styles", value: "Large linen red bow style, shooting star ornament style, striped ribbon star style" },
             { label: "Custom Options", value: "Custom size, custom color matching" },
             { label: "Applicable Scene", value: "Front door, entryway, mantel, wall, window, indoor, covered outdoor space" },
-            { label: "Features", value: "Lightweight, reusable, easy hanging, weather resistant for sheltered outdoor use" }]
+            { label: "Features", value: "Lightweight, reusable, easy hanging, weather resistant for sheltered outdoor use" }],
+        faq: [
+            {
+                q: "Can I order custom diameters or color combinations for this white PVC Christmas wreath?",
+                a: "Yes. While the standard diameter is 60cm (approx. 24-inch), custom sizes and alternative color combinations are available to match your seasonal display or retail collection. Share your preferred dimensions, accent palette, and estimated quantity via Email Inquiry or WhatsApp to discuss customization details."},
+            {
+                q: "What red-and-white decorative elements give this all-white wreath its festive candy-cane look?",
+                a: "Built on a lightweight all-white PVC pine base, the wreath pairs vibrant red accents—including poinsettia flowers, peppermint-style candy ornaments, star cutouts, glossy baubles, and textured fabric bows. Together, they create a crisp, cheerful red-and-white holiday contrast that stands out on both dark and light-colored surfaces."},
+            {
+                q: "Is this lightweight white PVC wreath suitable for both indoor walls and outdoor front door displays?",
+                a: "Yes. Because the circular frame is lightweight, it is easy to hang on front doors, fireplace mantels, windows, and interior walls without heavy-duty hardware. It works well for both indoor holiday styling and covered outdoor entryways, giving homes, cafes, and boutique storefronts an eye-catching seasonal focal point."},
+            {
+                q: "Are the red candy ornaments, bows, and white PVC pine branches easy to maintain between holiday seasons?",
+                a: "Yes. Gently fluff the white PVC pine tips and adjust the fabric bows after unpacking so the wreath looks full. Because the needles are solid white PVC rather than flocked powder, they are mess-free and easy to dust—simply store the wreath upright or flat in a dry box or breathable bag away from direct heat to keep the white branches crisp and the glossy ornaments vibrant."}]      
     },
     "christmas wreath pvc pine red gold poinsettia bauble for front door home wall decoration": {
         category: "holiday", 
@@ -354,7 +419,20 @@ const detailsDatabase = {
             { label: "Available Styles", value: "Simple poinsettia layout, sheer ribbon poinsettia layout, gold ball & wide red bow layout, frosted pinecone gold bauble layout, gold leaf poinsettia layout, dense red foliage mixed decor layout" },
             { label: "Custom Options", value: "Custom size, custom color combination" },
             { label: "Features", value: "Lightweight, reusable, easy hanging, durable PVC branches, classic red gold christmas tone" },
-            { label: "Application", value: "Front door, entryway, mantel, wall, window, indoor, covered outdoor space" }]
+            { label: "Application", value: "Front door, entryway, mantel, wall, window, indoor, covered outdoor space" }],
+        faq: [
+            {
+                q: "Why is the classic red and gold poinsettia combination a popular choice for traditional Christmas wreaths?",
+                a: "Rich red poinsettia flowers, glossy gold baubles, red berries, sheer ribbon bows, pinecones, and gold foliage accents create a timeless, high-contrast holiday palette. Layered over a full green PVC artificial pine base, the warm metallic touches catch indoor lighting and festive string lights beautifully, giving any entryway a welcoming traditional Christmas feel."},
+            {
+                q: "Is the 60cm diameter right for standard doors, and can custom wreath sizes or color matching be requested?",
+                a: "Yes. The standard 60cm (approx. 24-inch) circular diameter is well proportioned for most residential front doors, fireplace mantels, large windows, and interior walls. If you are sourcing for retail displays or specific project themes, custom sizes and tailored color matching are also supported upon request."},
+            {
+                q: "How well does this lightweight green PVC pine wreath hold up on sheltered outdoor doors and windows?",
+                a: "Built on a lightweight circular PVC pine frame, the wreath hangs effortlessly on indoor walls as well as sheltered outdoor front doors and covered porches. Keeping it away from direct heavy rain, snow, and prolonged harsh sunlight helps protect the sheer ribbon bows, gold foliage, and glossy baubles so it can be reused season after season."},
+            {
+                q: "What is the best way to inquire about bulk holiday wreaths, mixed designs, or custom packaging for small shops?",
+                a: "Reach out directly via Email Inquiry or WhatsApp with your preferred decorative style, target order quantity, destination country, and any custom packaging or color-matching requirements. We support flexible inquiries for boutique retailers, small overseas importers, and seasonal decorators with fast quotes and reliable lead times."}]      
     },
     "purple snow frosted pine wreath 30cm glitter poinsettia for holiday front door wall decor": {
         category: "holiday", 
@@ -375,7 +453,20 @@ const detailsDatabase = {
             { label: "Design Style", value: "Luxury purple christmas style / frosted snowy farmhouse style" },
             { label: "Custom Options", value: "Custom size, custom color matching" },
             { label: "Features", value: "Lightweight, reusable, easy hanging, snow frosted branches, glitter decorative elements" },
-            { label: "Application", value: "Front door, entryway, mantel, wall, window, indoor, covered outdoor space" }]
+            { label: "Application", value: "Front door, entryway, mantel, wall, window, indoor, covered outdoor space" }],
+        faq: [
+            {
+                q: "Where does a compact 30cm (12-inch) purple snow frosted Christmas wreath fit best?",
+                a: "At 30cm (approx. 12 inches) in diameter, this compact circular wreath is ideal for smaller spaces like apartment doors, interior bedroom or office doors, gallery walls, windows, and fireplace mantels. It also works beautifully as a table centerpiece base or a layered accent alongside larger holiday garlands and entryway decor."},
+            {
+                q: "What purple and glitter details are featured on the dark green PVC pine base?",
+                a: "The snow-frosted dark green PVC pine frame is richly decorated with glitter purple poinsettia flowers, matte and shiny purple baubles, striped fabric bows, miniature gift box ornaments, and berry clusters. The blend of frosted tips and sparkling purple accents creates an eye-catching, whimsical winter holiday look that stands out effortlessly."},
+            {
+                q: "Are custom sizes, alternate color schemes, and sheltered outdoor use supported for this wreath?",
+                a: "Yes. While the standard size is 30cm, custom diameters and tailored color schemes are available to suit your seasonal collection or display theme. The lightweight circular wreath is designed for indoor walls and windows as well as sheltered outdoor front doors—just keep it away from direct heavy rain and harsh sun to preserve the snow-frosted tips and glitter finish."},
+            {
+                q: "How can boutique retailers and buyers request wholesale pricing or custom packaging for purple holiday wreaths?",
+                a: "Reach out via Email Inquiry or WhatsApp with your target order quantity, preferred size or color scheme, destination country, and any custom packaging needs. We support flexible B2B inquiries for independent shops, small overseas importers, and event stylists with fast quotes and reliable lead times."}]      
     },
     "frosted snowy pine wreath red white star snowflake striped bow for winter xmas front door decor": {
         category: "holiday", 
@@ -396,7 +487,20 @@ const detailsDatabase = {
             { label: "Available Styles", value: "Oversized red bow star style, snowflake mixed star style, candle holder decorative style, gift element embellished style, simple ribbon star layout style" },
             { label: "Custom Options", value: "Custom size, customized color matching scheme" },
             { label: "Features", value: "Lightweight structure, recyclable, easy installation, frosted snow pine branches, classic winter red white aesthetic" },
-            { label: "Application", value: "Front door, entryway, fireplace mantel, wall, window, indoor space, covered outdoor area" }]
+            { label: "Application", value: "Front door, entryway, fireplace mantel, wall, window, indoor space, covered outdoor area" }],
+        faq: [
+            {
+                q: "What festive accents are featured on this frosted snowy red-and-white pine wreath?",
+                a: "This frost-snow artificial pine wreath pairs durable green PVC branches with playful red-and-white shooting star decorations, delicate snowflake accents, glossy baubles, and textured striped fabric ribbon bows. The snowy frosted tips give the classic red-and-white holiday palette a cozy, handcrafted winter charm that feels cheerful and modern."},
+            {
+                q: "Can personalized wreath sizes or custom color collocations be made for seasonal displays?",
+                a: "Yes. Multiple matching designs are available for selection, and personalized diameters or custom color collocations can be tailored to fit your retail assortment, storefront window, or holiday event theme. Reach out via Email Inquiry or WhatsApp with your preferred dimensions and palette to discuss customization options."},
+            {
+                q: "Where can a frosted snowy shooting star wreath be hung for indoor and winter front door decor?",
+                a: "It is built for versatile winter styling across entry doors, fireplace mantels, interior walls, and windows, as well as sheltered outdoor holiday scenes like covered porches. The durable green PVC frame holds its circular shape well throughout the season—just keep it out of direct heavy rain to protect the striped fabric ribbons and frosted finish."},
+            {
+                q: "How do small retail shops and overseas buyers place mixed-design or wholesale wreath inquiries?",
+                a: "Simply send your preferred matching designs, estimated order quantity, destination country, and any custom packaging or size notes via Email Inquiry or WhatsApp. We support flexible B2B inquiries for boutique retailers, small importers, and interior stylists with prompt quotes and clear lead times."}]      
     },
     // ==========================================
     // 💡 大类 1：Holiday Decor (cat: "garland")
@@ -417,7 +521,20 @@ const detailsDatabase = {
             { label: "PCS/CTN", value: "6PCS/CTN" },
             { label: "Package Size", value: "71x56x46CM" },
             { label: "Advantages", value: "Front Door, Fireplace, Wall, Entryway, Indoor Farmhouse Decor" },
-            { label: "Application", value: "Fireplace mantel, stair railing, door arch, indoor christmas scene decoration" }]
+            { label: "Application", value: "Fireplace mantel, stair railing, door arch, indoor christmas scene decoration" }],
+        faq: [
+            {
+                q: "Are the warm LED fairy lights already embedded in this red buffalo plaid Christmas garland?",
+                a: "Yes. This festive garland set comes with embedded warm LED fairy lights woven through durable artificial pine branches, foam red berries, natural pine cones, and classic red buffalo plaid ribbon. It gives your holiday setup an instant cozy glow right out of the box—no separate string light wrapping needed."},
+            {
+                q: "How flexible is the handmade pine and berry garland for shaping along mantels or doorways?",
+                a: "Built with a sturdy yet flexible handmade structure, the artificial pine garland bends easily to drape across fireplace mantels, wrap around stair railings, or frame front doors and entryways. You can gently fluff the pine needles and adjust the red plaid ribbon bows and berry clusters to fit both straight ledges and curved arches smoothly."},
+            {
+                q: "Will the foam red berries, pine cones, and buffalo plaid ribbon fade with repeated holiday use?",
+                a: "No. The garland is crafted with durable materials and stable, fade-resistant color designed for long-term indoor holiday decoration. After the season, simply dust it lightly and store it loosely coiled in a dry box or breathable storage bag so it stays full and vibrant year after year."},
+            {
+                q: "Can retail shops and small overseas importers request wholesale pricing for pre-lit farmhouse garlands?",
+                a: "Yes. We welcome flexible B2B inquiries from boutique shops, independent studios, and small importers looking for farmhouse Christmas garlands, mixed seasonal decor orders, or custom packaging options. Reach out via Email Inquiry or WhatsApp with your estimated order quantity and destination country for a tailored quote and lead time."}]      
     },
     "artificial christmas garland with berries poinsettia bows for mantle": {
         category: "holiday",
@@ -466,7 +583,20 @@ const detailsDatabase = {
             { label: "Package Size", value: "86x30x30CM" },
             { label: "Decoration", value: "Plaid ribbon, red berries, pine cones, foliage ornaments" },
             { label: "Features", value: "Fully pre-assembled, ready-to-display, stable decorative pot base, no extra decoration required" },
-            { label: "Application", value: "Front porch decor, entryway display, hallway ornament, indoor foyer christmas layout" }]
+            { label: "Application", value: "Front porch decor, entryway display, hallway ornament, indoor foyer christmas layout" }],
+        faq: [
+            {
+                q: "Is this pre-decorated potted Christmas tree ready to display straight out of the box?",
+                a: "Yes. The slim artificial pine tree arrives fully pre-decorated with classic red plaid ribbons, bright red berries, pine cones, and multi-color LED lights, already mounted in an antique-style decorative urn base. Simply unbox, gently fluff the branches, and place it wherever you want instant seasonal holiday charm—no extra ornaments or tree stand assembly needed."},
+            {
+                q: "What spaces work best for a slim tabletop Christmas tree with an antique urn base?",
+                a: "Its compact, slim silhouette makes it versatile for both tabletop and floor-level accents—ideal for indoor dining or side tables, front porches, entryways, hallways, and foyers. The weighted antique-style urn base keeps the potted pine tree balanced while adding a classic farmhouse touch to homes, offices, cafes, and boutique storefronts."},
+            {
+                q: "Do the multi-color LED lights and plaid ribbon ornaments create a festive look day and night?",
+                a: "Yes. During the day, the layered red plaid ribbons, red berries, green foliage, and natural-looking pine cones deliver a rich, traditional Christmas look. In the evening, the built-in multi-color LED lights add a cheerful, welcoming glow that brightens entryways and tabletop displays effortlessly."},
+            {
+                q: "How can independent shops and small overseas importers inquire about bulk potted Christmas trees?",
+                a: "Simply reach out via Email Inquiry or WhatsApp with your estimated order quantity, destination country, and any custom packaging preferences. We support flexible B2B inquiries for retail shops, interior stylists, and small importers looking for pre-lit potted Christmas trees or mixed seasonal decor assortments, with prompt quotes and clear lead times."}]
     },
     "farmhouse mini potted christmas tree set with artificial pine for green red indoor table decor": {
         category: "holiday",
@@ -486,13 +616,26 @@ const detailsDatabase = {
             { label: "Base Pot", value: "Red Plastic Pot" },
             { label: "Decorations", value: "Burlap Bow, Cotton Bolls, Pinecones, Wooden Angel, Wooden Snowflake, Red Berries, Red Baubles" },
             { label: "Suitable Placement", value: "Tabletop, Desk, Shelf, Mantel" },
-            { label: "Occasion", value: "Christmas, Winter Holiday, New Year, Party, Holiday Gifting" }]
+            { label: "Occasion", value: "Christmas, Winter Holiday, New Year, Party, Holiday Gifting" }],
+        faq: [
+            {
+                q: "What rustic farmhouse ornaments decorate this mini red-potted artificial pine Christmas tree?",
+                a: "This pre-decorated mini tree pairs a green artificial pine silhouette and a festive red pot base with warm, handcrafted-style accents—including burlap bows, soft natural cotton, pinecones, wooden angel and snowflake ornaments, bright red berries, and glossy red baubles. Together, they create a cozy rustic farmhouse holiday look that feels charming and timeless."},
+            {
+                q: "Which indoor surfaces are best suited for a compact farmhouse tabletop Christmas tree?",
+                a: "Designed in a space-saving compact size, this mini potted tree fits effortlessly on dining tables, office desks, bookshelves, coffee tables, kitchen counters, and fireplace mantels. It is also an easy way to bring warm Christmas cheer to small apartments, dorm rooms, cafe counters, or retail display shelves without taking up floor space."},
+            {
+                q: "Does this pre-decorated cotton-and-pinecone mini tree require any assembly or extra ornaments?",
+                a: "No assembly is required. Everything—from the burlap bow and wooden angel or snowflake charms to the natural cotton and red baubles—arrives pre-attached inside the sturdy red pot base. Simply unpack, lightly fluff the artificial pine tips to your preferred fullness, and set it directly on your table or mantel."},
+            {
+                q: "How can gift shops, studios, and small overseas buyers request wholesale quotes for mini farmhouse trees?",
+                a: "Send your target order quantity, preferred accent variations, destination country, and any custom packaging needs via Email Inquiry or WhatsApp. We welcome flexible B2B inquiries from boutique gift shops, seasonal decorators, and small importers looking for mini potted Christmas trees or mixed holiday tabletop assortments."}]
     },
     "mini christmas tree with bow and ornaments frosted tabletop holiday decorating": {
         category: "holiday",
         subcategory: "christmas", 
         code: "Item Code: mt20260716",
-        description: "Bring festive holiday charm to any small space with this pre-decorated mini desktop Christmas tree. Crafted with realistic frosted pine needles, cute pink bows, faux berries, and delicate holiday ornaments, it instantly brightens up your countertop or desk. It features a stable potted base that stands firmly on shelves, windowsills, and workstations. Made from premium durable materials, you can easily reuse this mess-free decoration year after year. It makes a perfect seasonal decor piece or a cozy Christmas gift for your friends and family.",
+        description: "Bring festive holiday charm to any small space with this pre-decorated mini desktop Christmas tree. Crafted with realistic frosted pine needles, cute red and white bows, faux berries, and delicate holiday ornaments, it instantly brightens up your countertop or desk. It features a stable potted base that stands firmly on shelves, windowsills, and workstations. Made from premium durable materials, you can easily reuse this mess-free decoration year after year. It makes a perfect seasonal decor piece or a cozy Christmas gift for your friends and family.",
         images: [
             "/aileen-home-studio/images/products/holiday-decor/christmas/mini-christmas-tree/mt20260716/mini-potted-christmas-tree-pink-bow-poinsettia-01.jpg",
             "/aileen-home-studio/images/products/holiday-decor/christmas/mini-christmas-tree/mt20260716/desktop-christmas-tree-pink-ribbon-poinsettia-pot-02.jpg",
@@ -505,7 +648,20 @@ const detailsDatabase = {
             { label: "Material", value: "High-quality PVC, Fabric, Plastic" },
             { label: "Base Type", value: "Weighted Potted Base" },
             { label: "Decorations", value: "Ribbons, Berries, Poinsettias, Baubles" },
-            { label: "Occasion", value: "Christmas, Winter Holidays, Home & Office Decor" }]
+            { label: "Occasion", value: "Christmas, Winter Holidays, Home & Office Decor" }],
+        faq: [
+            {
+                q: "How does this frosted mini desktop Christmas tree stay stable on desks, shelves, and windowsills?",
+                a: "It is anchored in a weighted, stable potted base designed specifically for flat indoor surfaces. Whether you place it on an office workstation, kitchen countertop, narrow windowsill, or bookshelf, the tree stands firmly upright without tipping—even in busy spaces."},
+            {
+                q: "What festive details give this frosted tabletop tree a cheerful, gift-ready holiday look?",
+                a: "Crafted with realistic frosted pine needles, the pre-decorated mini tree combines charming bows, faux red berries, and delicate holiday ornaments (such as peppermint-style baubles and natural pinecones) inside a woven-look red pot. Its crisp, compact silhouette makes it a cozy Christmas gift for friends, family, or coworkers as well as an effortless seasonal accent piece."},
+            {
+                q: "Is a frosted miniature Christmas tree messy to maintain or reuse year after year?",
+                a: "Not at all. Built from durable, mess-free materials, the frosted pine needles and attached ornaments are designed to hold up cleanly across multiple holiday seasons. Simply dust lightly with a dry brush or soft cloth after the holidays and store it upright in a dry box so it stays fresh and ready for next year."},
+            {
+                q: "Can boutique shops and small overseas importers order these frosted mini trees in bulk or mixed assortments?",
+                a: "Yes. We support flexible B2B inquiries for retail gift shops, cafes, studios, and small importers looking for pre-decorated tabletop Christmas trees, mixed seasonal assortments, or custom packaging options. Reach out via Email Inquiry or WhatsApp with your estimated order quantity and destination country for a tailored quote and lead time."}]
     },
     "60cm mini christmas tree with lights tabletop holiday decor": {
         category: "holiday",
