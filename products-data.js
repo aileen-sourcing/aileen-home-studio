@@ -762,7 +762,20 @@ const detailsDatabase = {
             { label: "Material", value: "Artificial eucalyptus leaves, faux flowers, rattan frame" },
             { label: "Available Styles", value: "Plain greenery base, daisy and wildflower assorted designs" },
             { label: "Feature", value: "Fade-resistant, maintenance free, lightweight and easy to hang" },
-            { label: "Application", value: "Outdoor / Indoor Front Door Welcome Display, Wall Window Farmhouse Spring Decor" }]
+            { label: "Application", value: "Outdoor / Indoor Front Door Welcome Display, Wall Window Farmhouse Spring Decor" }],
+        faq: [
+            {
+                q: "How realistic do the eucalyptus leaves and wildflowers look up close?",
+                a: "Crafted with varied shades of natural sage and emerald green, the layered eucalyptus sprigs, boxwood foliage, and delicate daisy blossoms mimic real botanical textures rather than flat, uniform plastic. Each stem is hand-arranged for airy movement and depth, giving your entryway or living room wall an authentic, fresh-cut greenery appearance."},
+            {
+                q: "What type of base is used on the back of this eucalyptus wreath?",
+                a: "This handmade greenery wreath is built on a sturdy, natural-look woven twig and grapevine-style ring. The structured backing holds its round shape without warping and provides plenty of natural crevices if you want to weave in a burlap bow, seasonal ribbon, or warm fairy lights for custom styling."},
+            {
+                q: "Does this spring greenery wreath fit standard front doors and double-door entryways?",
+                a: "Yes. Its balanced, full-foliage silhouette is proportioned to stand out cleanly on standard 36-inch single front doors, storm doors, and interior mirrors without overwhelming the frame. Ordering a matching pair also works well for symmetrical double front doors, French patio doors, or side-by-side hallway windows."},
+            {
+                q: "Is this artificial eucalyptus wreath a good option for housewarming gifts or wedding backdrops?",
+                a: "Definitely. Minimalist eucalyptus and wildflower greenery is a classic choice for housewarming gifts, bridal showers, and wedding arch or welcome-sign accents because it complements farmhouse, modern, coastal, and cottage interiors alike without triggering pollen allergies."}]
     },
     "artificial spring floral wreath mixed rose peony front door for farmhouse home decor": {
         category: "holiday",
@@ -781,7 +794,46 @@ const detailsDatabase = {
             { label: "Material", value: "Artificial roses peonies mixed flowers fabric leaves rattan frame" },
             { label: "Available Styles", value: "Multi-color mixed peony wreath hydrangea wreath assorted rose floral designs" },
             { label: "Features", value: "Fade-resistant maintenance free lightweight easy to hang reusable for seasonal decor" },
-            { label: "Application", value: "Outdoor / Indoor Front Door Welcome Display Wall Window Spring Decor" }]
+            { label: "Application", value: "Outdoor / Indoor Front Door Welcome Display Wall Window Spring Decor" }],
+        faq: [
+            {
+                q: "Can this artificial spring floral wreath be hung outdoors on a front door or porch?",
+                a: "Yes, this spring front door wreath is suitable for both indoor wall decor and sheltered outdoor use, such as a covered porch, patio entryway, or overhanging eaves. To protect the delicate silk roses, peonies, and wildflowers from fading or storm damage, it is best placed away from heavy rain, harsh wind, and prolonged direct afternoon sunlight."},
+            {
+                q: "How do I hang this farmhouse floral wreath without scratching my door?",
+                a: "The lightweight wreath base easily mounts on an over-the-door wreath hanger, a sturdy removable adhesive hook, or a small wall nail above a fireplace mantel. For glass or painted wood front doors, pairing the hanger with a thin felt pad on the back of the base helps prevent scratches and keeps the wreath securely in place."},
+            {
+                q: "Will the wreath arrive flattened during shipping, and how should I shape it?",
+                a: "To minimize shipping volume and protect the blooms in transit, the artificial branches and petals are gently compressed inside the box. Simply unpack the wreath and spend a minute fluffing the silk peonies, roses, and green foliage outward by hand to restore a full, lush, natural silhouette ready for display."},
+            {
+                q: "How can this wreath be stored after spring, and does it work for Easter or summer decor?",
+                a: "With its cheerful mix of pastel yellow, lavender, blue, peach, and cream blooms, this wreath transitions seamlessly from early spring and Easter straight through late summer and Mother's Day. When the season ends, store it flat inside a breathable wreath storage bag or its original box in a cool, dry area to prevent dust buildup and keep the flowers from crushing."}]
+    },
+    "spring artificial flowers in white ceramic vase pink rose peony decor": {
+        category: "holiday",
+        subcategory: "spring-decor", 
+        code: "Item Code: pp20261223",
+        description: "Elevate interior spaces with timeless botanical charm through this curated collection of spring artificial flowers in white ceramic vases. Vibrant blooms bring effortless warmth and visual balance to dining tables, shelves, entryways, and event settings, offering lasting beauty season after season without wilting. Versatile silhouettes allow individual styling or seamless pairing as new designs join the assortment.",
+        images: [
+            "/aileen-home-studio/images/products/holiday-decor/spring-decor/potted-plant/pp20261223/spring-faux-rose-centerpiece-white-shell-vase-pink.jpg",
+            "/aileen-home-studio/images/products/holiday-decor/spring-decor/potted-plant/pp20261223/spring-artificial-flowers-vase-pink-white-bow-ceramic.jpg",
+            "/aileen-home-studio/images/products/holiday-decor/spring-decor/potted-plant/pp20261223/spring-artificial-rose-peony-arrangement-white-vase.jpg"], 
+        specs: [
+            { label: "Product Name", value: "Spring Artificial Rose & Peony Flower Arrangements in White Ceramic Vases" },
+            { label: "Application", value: "Dining Table Centerpiece, Living Room, Office, Wedding, Mother's Day Gift" }],
+        faq: [
+            {
+                q: "Are these artificial flower arrangements suitable for both spring and year-round decor?",
+                a: "Yes. While the blush pink and magenta rose/peony color palette makes them an ideal centerpiece for spring refreshes, Mother's Day, and weddings, the classic white ceramic vases blend effortlessly into modern, coastal, and romantic interiors year-round."},
+            {
+                q: "Can I choose specific vase styles or mix different designs from this collection?",
+                a: "Yes. This collection features multiple coordinating white ceramic vase styles—including our Bow Accent, Classic Relief, and Sculpted Shell designs, with new seasonal styles added regularly. You can select individual favorites or mix and match designs for a cohesive display or wholesale assortment."},
+            {
+                q: "Do the white ceramic vases and faux flowers require any special maintenance?",
+                a: "No watering, trimming, or sunlight is needed. Simply keep them out of prolonged direct outdoor sunlight to preserve the vibrant pink and magenta tones, and lightly dust the petals and glazed ceramic surface with a soft dry brush or microfiber cloth when needed."},
+            {
+                q: "Can I order these floral centerpieces in bulk for my boutique, event, or retail store?",
+                a: "Yes. We support wholesale orders for small importers, gift shops, florists, and event planners, with flexible minimum order quantities (MOQs) depending on the style. Feel free to contact us directly via our inquiry form or WhatsApp for bulk quotes, shipping options, and custom packaging requests."}]
     },
     // ==========================================
     // 💡 大类 1：Holiday Decor (cat: "Summer decor")
@@ -1071,7 +1123,7 @@ const detailsDatabase = {
                 q: "What color options are available in this beaded heart collection, and can wholesale buyers mix colors?",
                 a: "This collection features classic Valentine's Day and romantic tones—including rich crimson red, soft blush pink, and rose pink—with additional colorways added periodically. Wholesale buyers can mix multiple colors within a single order to build coordinated retail assortments for Valentine's Day, Mother's Day, and wedding events."}]
     },
-    "heart tulip wreath with satin bow wholesale valentines spring decor": {
+    "heart tulip wreath with satin bow wholesale valentines decor": {
         category: "holiday",
         subcategory: "valentines-day", 
         code: "Item Code: vd20261210",
