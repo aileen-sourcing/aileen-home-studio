@@ -719,7 +719,20 @@ const detailsDatabase = {
             { label: "Ornament Shapes", value: "Nutcracker, Santa Claus, Snowflake, Wreath, Xmas Sock, Mini Christmas Tree, Gift Pouch, Round Baubles" },
             { label: "Packing", value: "Luxury Divided Gift Box with Transparent PVC Window" },
             { label: "Usage", value: "Christmas Tree Hanging Decor, Home Indoor Holiday Decor, Party & Shop Display, Holiday Gift" },
-            { label: "Feature", value: "Lightweight, Reusable, Pre-assorted shapes, Ready-to-hang" }]
+            { label: "Feature", value: "Lightweight, Reusable, Pre-assorted shapes, Ready-to-hang" }],
+        faq: [
+            {
+                q: "Are these shatterproof Christmas ornaments safe for homes with kids and pets?",
+                a: "Yes. Unlike traditional glass baubles that break easily, every piece is molded from lightweight, shatterproof plastic. If a ball or nutcracker figurine gets knocked off the tree by children or pets, it won't shatter into sharp fragments, making it a safe choice for family living rooms."},
+            {
+                q: "Do the ornaments come ready to hang, or do I need to buy hooks separately?",
+                a: "Each ornament features a pre-attached hanging loop so you can hang it directly onto tree branches, garlands, or wreaths right out of the gift box without purchasing extra strings."},
+            {
+                q: "What size Christmas tree works best with this assorted ornament set?",
+                a: "Because the box mixes smaller accent baubles with larger statement pieces like the Santa, nutcracker, stocking, and wreath shapes, one set works nicely on a 4-foot to 6-foot tabletop or slim tree. For a fuller 7-foot or 9-foot tree, combining two or more sets—or mixing the red & gold, navy blue & silver, and gold & silver themes—gives more balanced visual coverage."},
+            {
+                q: "Can the glitter finish and box be reused for next year's holiday storage?",
+                a: "Yes. The divided gift box acts as a protective storage tray that keeps the Santa, snowflake, and bauble shapes separated so they don't scratch or tangle in off-season storage. The plastic bases resist cracking and retain their color well year after year when stored in a cool, dry place."}]
     },
     "shatterproof christmas baubles set mixed glitter and shiny balls for home decor": {
         category: "holiday",
@@ -741,7 +754,20 @@ const detailsDatabase = {
             { label: "Color", value: "Multi-color: purple-silver, blue-silver, teal-gold, gold, dark-blue-silver, Pink-sliver" },
             { label: "Package", value: "Clear plastic bucket packaging" },
             { label: "Feature", value: "Lightweight, shatter-resistant, easy to hang" },
-            { label: "Application", value: "Christmas tree, holiday party, home decoration" }]
+            { label: "Application", value: "Christmas tree, holiday party, home decoration" }],
+        faq: [
+            {
+                q: "Does the glitter finish on these baubles shed heavily when handling?",
+                a: "The glitter coating on the baubles is sealed onto the plastic base to minimize shedding. While a tiny amount of loose sparkle may appear when you first unpack the cylinder, it won't leave heavy residue on your hands, floor, or gift wrapping."},
+            {
+                q: "Are these plastic Christmas balls light enough for thin or artificial tree branches?",
+                a: "Yes. Each bauble is molded from hollow, lightweight plastic, so even the larger carved and glittered spheres won't weigh down delicate outer tips or bend thinner branches on artificial, flocked, or tabletop trees."},
+            {
+                q: "Can these baubles be used for DIY wreaths, garlands, or table bowls instead of just tree hanging?",
+                a: "Definitely. Their round, balanced shapes and mix of shiny, matte, and glitter finishes work well tucked into evergreen garlands, arranged inside glass centerpiece bowls, or attached to custom holiday wreaths and staircase banisters."},
+            {
+                q: "Are these shatterproof ornaments suitable for covered outdoor trees or porch displays?",
+                a: "Yes, they hold up well in covered outdoor spaces such as porches, patios, and entryways where they are sheltered from heavy rain and direct harsh sunlight. Because they won't rust or shatter in light wind, they are a practical choice for semi-outdoor holiday decor."}]
     },
     // ==========================================
     // 💡 大类 1：Holiday Decor (cat: "Spring decor")
