@@ -835,6 +835,31 @@ const detailsDatabase = {
                 q: "Can I order these floral centerpieces in bulk for my boutique, event, or retail store?",
                 a: "Yes. We support wholesale orders for small importers, gift shops, florists, and event planners, with flexible minimum order quantities (MOQs) depending on the style. Feel free to contact us directly via our inquiry form or WhatsApp for bulk quotes, shipping options, and custom packaging requests."}]
     },
+    "pink faux peony garden rose bouquet in ceramic vase table centerpiece": {
+        category: "holiday",
+        subcategory: "spring-decor", 
+        code: "Item Code: pp20261225",
+        description: "Each bouquet is arranged to look full from every angle and keeps its color and shape year-round, offering a lasting alternative to fresh flowers that wilt quickly. It adds a soft, natural pop of pink to indoor spaces without daily upkeep or watering.",
+        images: [
+            "/aileen-home-studio/images/products/holiday-decor/spring-decor/potted-plant/pp20261225/artificial-garden-rose-bouquet-ribbed-vase-pink.jpg",
+            "/aileen-home-studio/images/products/holiday-decor/spring-decor/potted-plant/pp20261225/faux-peony-bouquet-striped-ceramic-vase-pink.jpg"], 
+        specs: [
+            { label: "Care & Maintenance", value: "Dust gently with a dry cloth or cool hairdryer; no water needed" },
+            { label: "Application", value: "Dining Table, Living Room, Bedroom, Office, Gift" }],
+        faq: [
+            {
+                q: "Do the artificial flowers and the ceramic vase come together as a complete set?",
+                a: "Yes, every style option includes both the pre-arranged silk flower bouquet and its matching ceramic vase, ready to display straight out of the box."},
+            {
+                q: "What is the difference between the pink peony and the garden rose styles?",
+                a: "The faux peony option features large, airy ruffled blooms paired with a vertical brown-striped ceramic vase, while the garden rose style features dense, cabbage-rose petals in a sculpted matte ribbed vase."},
+            {
+                q: "How do I reshape the silk petals if they get slightly compressed during shipping?",
+                a: "Simply fluff the layered silk petals gently with your fingers and bend the flexible wired stems to create a full, natural silhouette tailored to your space."},
+            {
+                q: "Can I order mixed styles in bulk for weddings, events, or retail stores?",
+                a: "Yes, we support both single-piece purchases and flexible wholesale orders with mixed styles and custom options for events, boutique offices, and home decor shops."}]
+    },
     // ==========================================
     // 💡 大类 1：Holiday Decor (cat: "Summer decor")
     "summer wreath artificial greenery sunflower lemon fruit yellow for front door home wall decor": {
